@@ -1,9 +1,0 @@
-# Carabobo Federal 1830
-
-> Publicación Federal de Carabobo Federal 1830: análisis y propuestas para que Carabobo y sus municipios ejerzan su autonomía, de la electricidad al federalismo.
-
-## Piezas
-
-- [De la descentralización, a la federación](https://carabobo1830.org/de-la-descentralizacion-a-la-federacion/) (es, Julio Castillo Sagarzazu, 2026-12-16): Julio Castillo Sagarzazu sobre el anuncio de María Corina Machado de profundizar la descentralización hasta un genuino federalismo: competencias para estados y municipios, una Hacienda Pública Regional y un nuevo Pacto Federal Nacional.
-- [Electric autonomy: a guide to distributed generation in Carabobo](https://carabobo1830.org/autonomia-electrica/en/) (en, Chubeto Bolívar (JB), 2026-12-16): A school, an apartment building or a small business in Carabobo, Venezuela, can cover 80% to 98% of its power use with solar and batteries, for less than diesel. How to do it, and where it stops: for the region, microgrids are part of the answer, not all of it.
-- [Autonomía eléctrica: guía de generación distribuida para Carabobo](https://carabobo1830.org/autonomia-electrica/) (es, Chubeto Bolívar (JB), 2026-12-16): Un colegio, un condominio o una pyme de Carabobo puede cubrir entre 80 % y 98 % de su consumo con solar y baterías, a menos de lo que cuesta el diésel. Cómo hacerlo, y hasta dónde llega: para la región, las microrredes son una parte de la solución, no toda.

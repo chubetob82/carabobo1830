@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-# El sitio aún no se indexa: cada página lleva noindex.
-Sitemap: https://carabobo1830.org/sitemap.xml
+# Sin lanzar: cada página lleva noindex.
